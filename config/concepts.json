@@ -1,0 +1,21 @@
+{
+  "assumptions": {
+    "hours_per_year": 4800, "rated_units_per_hour": 7200, "baseline_availability": 0.87,
+    "baseline_performance": 0.90, "baseline_yield": 0.975,
+    "baseline_kwh_per_running_hour": 220, "baseline_idle_kw": 45,
+    "unit_contribution_eur": 0.045, "material_cost_per_reject_eur": 0.045,
+    "electricity_eur_per_kwh": 0.15, "carbon_kg_per_kwh": 0.22,
+    "demand_units_per_year": 28000000, "discount_rate": 0.08,
+    "years": 5, "trials": 3000, "seed": 2027,
+    "uncertainty": {"availability_sd": 0.025, "performance_sd": 0.025, "yield_sd": 0.006,
+      "demand_cv": 0.09, "price_cv": 0.25, "contribution_cv": 0.15, "effect_cv": 0.25,
+      "capex_cv": 0.15}
+  },
+  "concepts": [
+    {"name":"Baseline","description":"No intervention", "capex":0,"annual_opex":0,"availability_gain":0,"performance_gain":0,"yield_gain":0,"running_energy_reduction":0,"idle_energy_reduction":0,"implementation_weeks":0,"readiness":5},
+    {"name":"Adaptive drive control","description":"Variable-speed drive and idle-state optimisation", "capex":135000,"annual_opex":9000,"availability_gain":0.005,"performance_gain":0.008,"yield_gain":0.002,"running_energy_reduction":0.16,"idle_energy_reduction":0.28,"implementation_weeks":10,"readiness":4},
+    {"name":"Vision-assisted quality","description":"Inspection feedback and early reject detection", "capex":185000,"annual_opex":18000,"availability_gain":0.014,"performance_gain":0.008,"yield_gain":0.014,"running_energy_reduction":-0.025,"idle_energy_reduction":0,"implementation_weeks":14,"readiness":3},
+    {"name":"Condition-based maintenance","description":"Sensor-led maintenance scheduling and anomaly alerts", "capex":210000,"annual_opex":24000,"availability_gain":0.055,"performance_gain":0.015,"yield_gain":0.003,"running_energy_reduction":0.025,"idle_energy_reduction":0.08,"implementation_weeks":18,"readiness":3},
+    {"name":"Integrated pilot","description":"Combined energy, reliability and quality improvements", "capex":460000,"annual_opex":46000,"availability_gain":0.06,"performance_gain":0.028,"yield_gain":0.016,"running_energy_reduction":0.14,"idle_energy_reduction":0.25,"implementation_weeks":26,"readiness":2}
+  ]
+}

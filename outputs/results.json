@@ -1,0 +1,257 @@
+{
+  "assumptions": {
+    "hours_per_year": 4800,
+    "rated_units_per_hour": 7200,
+    "baseline_availability": 0.87,
+    "baseline_performance": 0.9,
+    "baseline_yield": 0.975,
+    "baseline_kwh_per_running_hour": 220,
+    "baseline_idle_kw": 45,
+    "unit_contribution_eur": 0.045,
+    "material_cost_per_reject_eur": 0.045,
+    "electricity_eur_per_kwh": 0.15,
+    "carbon_kg_per_kwh": 0.22,
+    "demand_units_per_year": 28000000,
+    "discount_rate": 0.08,
+    "years": 5,
+    "trials": 3000,
+    "seed": 2027,
+    "uncertainty": {
+      "availability_sd": 0.025,
+      "performance_sd": 0.025,
+      "yield_sd": 0.006,
+      "demand_cv": 0.09,
+      "price_cv": 0.25,
+      "contribution_cv": 0.15,
+      "effect_cv": 0.25,
+      "capex_cv": 0.15
+    }
+  },
+  "concepts": [
+    {
+      "name": "Baseline",
+      "description": "No intervention",
+      "capex": 0,
+      "annual_opex": 0,
+      "availability_gain": 0,
+      "performance_gain": 0,
+      "yield_gain": 0,
+      "running_energy_reduction": 0,
+      "idle_energy_reduction": 0,
+      "implementation_weeks": 0,
+      "readiness": 5
+    },
+    {
+      "name": "Adaptive drive control",
+      "description": "Variable-speed drive and idle-state optimisation",
+      "capex": 135000,
+      "annual_opex": 9000,
+      "availability_gain": 0.005,
+      "performance_gain": 0.008,
+      "yield_gain": 0.002,
+      "running_energy_reduction": 0.16,
+      "idle_energy_reduction": 0.28,
+      "implementation_weeks": 10,
+      "readiness": 4
+    },
+    {
+      "name": "Vision-assisted quality",
+      "description": "Inspection feedback and early reject detection",
+      "capex": 185000,
+      "annual_opex": 18000,
+      "availability_gain": 0.014,
+      "performance_gain": 0.008,
+      "yield_gain": 0.014,
+      "running_energy_reduction": -0.025,
+      "idle_energy_reduction": 0,
+      "implementation_weeks": 14,
+      "readiness": 3
+    },
+    {
+      "name": "Condition-based maintenance",
+      "description": "Sensor-led maintenance scheduling and anomaly alerts",
+      "capex": 210000,
+      "annual_opex": 24000,
+      "availability_gain": 0.055,
+      "performance_gain": 0.015,
+      "yield_gain": 0.003,
+      "running_energy_reduction": 0.025,
+      "idle_energy_reduction": 0.08,
+      "implementation_weeks": 18,
+      "readiness": 3
+    },
+    {
+      "name": "Integrated pilot",
+      "description": "Combined energy, reliability and quality improvements",
+      "capex": 460000,
+      "annual_opex": 46000,
+      "availability_gain": 0.06,
+      "performance_gain": 0.028,
+      "yield_gain": 0.016,
+      "running_energy_reduction": 0.14,
+      "idle_energy_reduction": 0.25,
+      "implementation_weeks": 26,
+      "readiness": 2
+    }
+  ],
+  "results": [
+    {
+      "name": "Baseline",
+      "description": "No intervention",
+      "capex": 0,
+      "readiness": 5,
+      "weeks": 0,
+      "npv_p10": 0.0,
+      "npv_median": 0.0,
+      "npv_p90": 0.0,
+      "probability_positive": 0.0,
+      "probability_payback": 1.0,
+      "net_annual_median": 0.0,
+      "capex_ceiling_65pct_eur": 0.0,
+      "energy_intensity_reduction_pct": 0.0,
+      "reject_rate_reduction_pp": 0.0,
+      "annual_co2e_avoided_t": 0.0,
+      "final_good_units": 26036268.52272909,
+      "final_oee_pct": 76.48264511820297,
+      "final_demand_served_pct": 94.54915065394508,
+      "probability_no_output_loss": 1.0,
+      "pilot_gate": false
+    },
+    {
+      "name": "Adaptive drive control",
+      "description": "Variable-speed drive and idle-state optimisation",
+      "capex": 135000,
+      "readiness": 4,
+      "weeks": 10,
+      "npv_p10": -77124.832290622,
+      "npv_median": -27361.750529379977,
+      "npv_p90": 35250.34070361205,
+      "probability_positive": 0.279,
+      "probability_payback": 0.503,
+      "net_annual_median": 28248.324626015266,
+      "capex_ceiling_65pct_eur": 92555.65467166288,
+      "energy_intensity_reduction_pct": 16.613238586268995,
+      "reject_rate_reduction_pp": 0.19189611657260738,
+      "annual_co2e_avoided_t": 32.26793352316399,
+      "final_good_units": 26358348.887463283,
+      "final_oee_pct": 77.75694435248487,
+      "final_demand_served_pct": 96.09162657997727,
+      "probability_no_output_loss": 1.0,
+      "pilot_gate": false
+    },
+    {
+      "name": "Vision-assisted quality",
+      "description": "Inspection feedback and early reject detection",
+      "capex": 185000,
+      "readiness": 3,
+      "weeks": 14,
+      "npv_p10": -162278.14019273748,
+      "npv_median": -97032.52179464913,
+      "npv_p90": -20190.205148908677,
+      "probability_positive": 0.056666666666666664,
+      "probability_payback": 0.154,
+      "net_annual_median": 25876.120146353438,
+      "capex_ceiling_65pct_eur": 67579.61909760752,
+      "energy_intensity_reduction_pct": 0.1805458644229264,
+      "reject_rate_reduction_pp": 1.3348157320856144,
+      "annual_co2e_avoided_t": -5.961250500008418,
+      "final_good_units": 26722386.5272633,
+      "final_oee_pct": 79.48500827339645,
+      "final_demand_served_pct": 98.21050911391444,
+      "probability_no_output_loss": 1.0,
+      "pilot_gate": false
+    },
+    {
+      "name": "Condition-based maintenance",
+      "description": "Sensor-led maintenance scheduling and anomaly alerts",
+      "capex": 210000,
+      "readiness": 3,
+      "weeks": 18,
+      "npv_p10": -187276.68021222128,
+      "npv_median": -89104.35257843259,
+      "npv_p90": 27691.275979400565,
+      "probability_positive": 0.15366666666666667,
+      "probability_payback": 0.3016666666666667,
+      "net_annual_median": 35549.46028085181,
+      "capex_ceiling_65pct_eur": 91738.43853958986,
+      "energy_intensity_reduction_pct": 4.924150930893132,
+      "reject_rate_reduction_pp": 0.2878441748589148,
+      "annual_co2e_avoided_t": -0.4208344072227419,
+      "final_good_units": 27350377.273538038,
+      "final_oee_pct": 82.78551634957309,
+      "final_demand_served_pct": 99.99999999999999,
+      "probability_no_output_loss": 1.0,
+      "pilot_gate": false
+    },
+    {
+      "name": "Integrated pilot",
+      "description": "Combined energy, reliability and quality improvements",
+      "capex": 460000,
+      "readiness": 2,
+      "weeks": 26,
+      "npv_p10": -408628.7102951483,
+      "npv_median": -250843.64242157794,
+      "npv_p90": -71319.69581562631,
+      "probability_positive": 0.04133333333333333,
+      "probability_payback": 0.125,
+      "net_annual_median": 53404.78008833469,
+      "capex_ceiling_65pct_eur": 163572.36053576358,
+      "energy_intensity_reduction_pct": 17.623812801136538,
+      "reject_rate_reduction_pp": 1.5138405359696407,
+      "annual_co2e_avoided_t": 26.859677850106337,
+      "final_good_units": 27683283.53881704,
+      "final_oee_pct": 85.46636706783606,
+      "final_demand_served_pct": 100.0,
+      "probability_no_output_loss": 1.0,
+      "pilot_gate": false
+    }
+  ],
+  "pareto": [
+    "Adaptive drive control",
+    "Integrated pilot"
+  ],
+  "pilot": null,
+  "stress_target": "Adaptive drive control",
+  "sensitivity": [
+    {
+      "scenario": "Reference",
+      "median_npv": -27361.750529379977,
+      "probability_positive": 0.279
+    },
+    {
+      "scenario": "Demand \u221220%",
+      "median_npv": -77226.77241147807,
+      "probability_positive": 0.018333333333333333
+    },
+    {
+      "scenario": "Demand +20%",
+      "median_npv": -4973.648454946699,
+      "probability_positive": 0.45566666666666666
+    },
+    {
+      "scenario": "Electricity \u221240%",
+      "median_npv": -60917.37348213221,
+      "probability_positive": 0.07133333333333333
+    },
+    {
+      "scenario": "Electricity +40%",
+      "median_npv": 6263.606144445868,
+      "probability_positive": 0.5536666666666666
+    },
+    {
+      "scenario": "Contribution \u221230%",
+      "median_npv": -42043.13119949763,
+      "probability_positive": 0.166
+    },
+    {
+      "scenario": "CAPEX +30%",
+      "median_npv": -67228.9365773692,
+      "probability_positive": 0.097
+    },
+    {
+      "scenario": "Benefits \u221230%",
+      "median_npv": -68929.85548402871,
+      "probability_positive": 0.036333333333333336
+    }
+  ]
+}
