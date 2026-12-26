@@ -54,4 +54,4 @@ The default configuration recommends **holding all concepts at the screen**. Ada
 
 ## Limits and authorship
 
-This is a screening prototype, not a validated physical simulation, production-control system, quality certification, or investment recommendation. No claim is made about food safety, packaging effectiveness, real-world performance or vendor technology. It was prepared with AI-assisted coding; readers should inspect, run and challenge the assumptions before representing the work as their own competence. The next step is measurement-based calibration and independent validation, not live deployment.
+This is a screening prototype, not a validated physical simulation, production-control system, quality certification, or investment recommendation. No claim is made about food safety, packaging effectiveness, real-world performance or vendor technology. Readers should inspect, run and challenge the assumptions before representing the work as their own competence. The next step is measurement-based calibration and independent validation, not live deployment.
